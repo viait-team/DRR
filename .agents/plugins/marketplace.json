@@ -1,0 +1,22 @@
+{
+  "name": "drr",
+  "interface": {
+    "displayName": "Deep Research & Reasoning"
+  },
+  "plugins": [
+    {
+      "name": "drr",
+      "version": "0.1.0",
+      "description": "Agent skill for deep research and problem-transfer reasoning: counter-arguments, claim enhancement, and sound extrapolation.",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
