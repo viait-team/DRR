@@ -1,0 +1,21 @@
+{
+  "name": "drr",
+  "version": "0.1.0",
+  "description": "Agent skill for deep research and problem-transfer reasoning: counter-arguments, claim enhancement, and sound extrapolation.",
+  "author": {
+    "name": "viait-team"
+  },
+  "repository": "https://github.com/viait-team/DRR",
+  "license": "Apache-2.0",
+  "keywords": [
+    "drr",
+    "deep-research",
+    "reasoning",
+    "counter-argument",
+    "claim-enhancement",
+    "extrapolation",
+    "critical-thinking",
+    "skills",
+    "ai"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "drr",
+  "owner": {
+    "name": "viait-team"
+  },
+  "metadata": {
+    "description": "Agent skill for deep research and problem-transfer reasoning: counter-arguments, claim enhancement, and sound extrapolation.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "drr",
+      "description": "Agent skill for deep research and problem-transfer reasoning: counter-arguments, claim enhancement, and sound extrapolation.",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}
